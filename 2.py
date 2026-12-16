@@ -7,6 +7,7 @@ a=int(input("Podaj a"))
 b=int(input("Podaj b"))
 c=int(input("Podaj c"))
 
+###########max 3##################
 if a>b:
     if a>c:
         print(a)
@@ -17,3 +18,13 @@ elif b>c:
 else:
     print(c)
 
+d=int(input("Podaj d"))
+##################max 4########################
+if a>b:
+    if a>c:
+        if a>d: print(a)
+        else: print(c)
+
+
+
+#############################################

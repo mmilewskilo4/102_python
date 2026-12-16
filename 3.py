@@ -1,0 +1,1 @@
+# zadania: system punktowania w LO, warunek na trujkąt, test na parzystość
